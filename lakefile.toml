@@ -1,0 +1,10 @@
+name = "tarai_lean"
+version = "0.1.0"
+defaultTargets = ["tarai_lean"]
+
+[[lean_lib]]
+name = "TaraiLean"
+
+[[lean_exe]]
+name = "tarai_lean"
+root = "Main"
