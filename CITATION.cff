@@ -1,11 +1,11 @@
 cff-version: 1.2.0
 message: "If you use this software, please cite it as below."
-title: "tarai_lean: Knuth's Higher-Dimensional Tarai Function in Lean 4"
+title: "tarai_lean: Knuth's Higher-Dimensional Tarai Functions in Lean 4"
 abstract: "A Lean 4 formalization of the higher-dimensional generalization of the Tarai (Takeuchi) function defined by Knuth in 'Textbook Examples of Recursion' (1991). We formalized the theorem, due to Ishiu and Kikuchi (2015), that these functions terminate with call-by-need in every dimension n>=3. We also formalize the theorems of Ishiu on the conditions under which for the four-dimensional Tarai function terminates. "
 type: software
 authors:
   - family-names: "Ishiu"
     given-names: "Tetsuya"
-    orcid: "https://orcid.org/0000-0002-4070-1480"  # なければこの行を削除
-version: 1.0.0
+    orcid: "https://orcid.org/0000-0002-4070-1480"
+version: 1.0.1
 license: Apache-2.0
